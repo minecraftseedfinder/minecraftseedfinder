@@ -16,6 +16,6 @@
 ## 💬 Community
 - **Discord:** https://discord.gg/39pNqPWbp
 - **DISBOARD:** https://disboard.org/server/1562223621458493523
-- **Facebook:** https://facebook.com/61595411678962
+- **Facebook:** https://facebook.com/minecraftseedfinder
 
 *Stop exploring blind — plan before you punch trees. 🌲*
